@@ -1,0 +1,11 @@
+{
+    "storage_path": "./qdrant_storage",
+    "collection_name": "image_search",
+    "model_name": "xlm-roberta-base-ViT-B-32",
+    "pretrained": "laion5b_s13b_b90k",
+    "device": "auto",
+    "scan_extensions": ["*.jpg", "*.jpeg", "*.png"],
+    "default_search_limit": 20,
+    "auto_save_interval": 50
+}
+

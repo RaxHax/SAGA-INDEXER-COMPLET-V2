@@ -1,0 +1,8 @@
+torch
+torchvision
+open-clip-torch
+qdrant-client
+Pillow
+selenium
+webdriver-manager
+requests
